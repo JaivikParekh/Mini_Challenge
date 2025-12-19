@@ -52,10 +52,6 @@ python ssl_checker.py domain.com --compact
 - `2` - Certificate expired
 - `3` - Connection/execution error
 
-## Post-Quantum Context
-
-The tool identifies TLS protocol versions (1.2, 1.3) which is relevant for Post-Quantum Cryptography readiness. TLS 1.3 is designed for easier integration of quantum-safe cipher suites.
-
 ## Testing
 
 ```bash
@@ -63,7 +59,4 @@ python test_checker.py
 ```
 
 ---
-
-**Built with:** Python standard library (`ssl`, `socket`, `json`, `argparse`)  
-**Author:** Jaivik Parekh
 
